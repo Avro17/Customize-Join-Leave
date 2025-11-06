@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+build/
+*.class
+*.jar
+*.log
+.DS_Store
+.vscode/
+*.iml
+*.iws
+*.ipr
+out/

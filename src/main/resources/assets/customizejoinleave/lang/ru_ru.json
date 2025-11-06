@@ -1,0 +1,32 @@
+{
+  "customizejoinleave.title": "Customize Join Leave",
+
+  "category.customizejoinleave.join_messages": "Сообщения о входе",
+  "category.customizejoinleave.join_messages.tooltip": "Настройка внешнего вида сообщений о присоединении",
+  "category.customizejoinleave.leave_messages": "Сообщения о выходе",
+  "category.customizejoinleave.leave_messages.tooltip": "Настройка внешнего вида сообщений об отключении",
+
+  "group.customizejoinleave.format": "Структура сообщения",
+  "group.customizejoinleave.colors": "Цвета",
+  "group.customizejoinleave.formatting": "Форматирование текста",
+
+  "option.customizejoinleave.join_bracket_left": "Левая скобка",
+  "option.customizejoinleave.join_symbol": "Символ",
+  "option.customizejoinleave.join_bracket_right": "Правая скобка",
+  "option.customizejoinleave.join_bracket_left_color": "Цвет левой скобки",
+  "option.customizejoinleave.join_symbol_color": "Цвет символа",
+  "option.customizejoinleave.join_bracket_right_color": "Цвет правой скобки",
+  "option.customizejoinleave.join_player_name_color": "Цвет имени игрока",
+  "option.customizejoinleave.join_bold": "Жирный текст",
+  "option.customizejoinleave.join_italic": "Курсив",
+
+  "option.customizejoinleave.leave_bracket_left": "Левая скобка",
+  "option.customizejoinleave.leave_symbol": "Символ",
+  "option.customizejoinleave.leave_bracket_right": "Правая скобка",
+  "option.customizejoinleave.leave_bracket_left_color": "Цвет левой скобки",
+  "option.customizejoinleave.leave_symbol_color": "Цвет символа",
+  "option.customizejoinleave.leave_bracket_right_color": "Цвет правой скобки",
+  "option.customizejoinleave.leave_player_name_color": "Цвет имени игрока",
+  "option.customizejoinleave.leave_bold": "Жирный текст",
+  "option.customizejoinleave.leave_italic": "Курсив"
+}

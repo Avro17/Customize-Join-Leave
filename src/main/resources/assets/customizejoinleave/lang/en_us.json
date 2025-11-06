@@ -1,0 +1,32 @@
+{
+  "customizejoinleave.title": "Customize Join Leave",
+
+  "category.customizejoinleave.join_messages": "Join Messages",
+  "category.customizejoinleave.join_messages.tooltip": "Configure the appearance of join messages",
+  "category.customizejoinleave.leave_messages": "Leave Messages",
+  "category.customizejoinleave.leave_messages.tooltip": "Configure the appearance of leave messages",
+
+  "group.customizejoinleave.format": "Format",
+  "group.customizejoinleave.colors": "Colors",
+  "group.customizejoinleave.formatting": "Text Formatting",
+
+  "option.customizejoinleave.join_bracket_left": "Left Bracket",
+  "option.customizejoinleave.join_symbol": "Symbol",
+  "option.customizejoinleave.join_bracket_right": "Right Bracket",
+  "option.customizejoinleave.join_bracket_left_color": "Left Bracket Color",
+  "option.customizejoinleave.join_symbol_color": "Symbol Color",
+  "option.customizejoinleave.join_bracket_right_color": "Right Bracket Color",
+  "option.customizejoinleave.join_player_name_color": "Player Name Color",
+  "option.customizejoinleave.join_bold": "Bold Text",
+  "option.customizejoinleave.join_italic": "Italic Text",
+
+  "option.customizejoinleave.leave_bracket_left": "Left Bracket",
+  "option.customizejoinleave.leave_symbol": "Symbol",
+  "option.customizejoinleave.leave_bracket_right": "Right Bracket",
+  "option.customizejoinleave.leave_bracket_left_color": "Left Bracket Color",
+  "option.customizejoinleave.leave_symbol_color": "Symbol Color",
+  "option.customizejoinleave.leave_bracket_right_color": "Right Bracket Color",
+  "option.customizejoinleave.leave_player_name_color": "Player Name Color",
+  "option.customizejoinleave.leave_bold": "Bold Text",
+  "option.customizejoinleave.leave_italic": "Italic Text"
+}

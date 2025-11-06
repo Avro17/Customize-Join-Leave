@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "customizejoinleave",
+  "version": "${version}",
+  "name": "Customize Join Leave",
+  "description": "Customizable join and leave messages for Minecraft servers. Supports all 157 Minecraft languages and full color/formatting customization.",
+  "authors": [
+    "Avro170"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/customize-join-leave",
+    "sources": "https://github.com/Avro17/customize-join-leave",
+    "issues": "https://github.com/Avro17/customize-join-leave/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.avro170.customizejoinleave.CustomizeJoinLeave"
+    ],
+    "modmenu": [
+      "com.avro170.customizejoinleave.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "customizejoinleave.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21",
+    "java": ">=21"
+  },
+  "suggests": {
+    "yacl": "*",
+    "modmenu": "*"
+  }
+}
